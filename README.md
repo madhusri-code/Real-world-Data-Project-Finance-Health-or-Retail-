@@ -35,6 +35,9 @@ A logistic regression model predicts whether an existing customer makes a repeat
 3. Use recency, purchase frequency, and monetary value to target likely repeat customers.
 4. Monitor model precision and recall before using it for campaigns; the model is a decision-support tool, not a guarantee.
 
+## Get the data
+The dataset is not stored in this repository. Download it from https://archive.ics.uci.edu/dataset/502/online+retail+ii, unzip it, and save `online_retail_II.xlsx` in a `data/` folder.
+
 ## Reproduce
 Run:
 `& ".venv\Scripts\python.exe" analysis.py`
